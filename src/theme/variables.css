@@ -1,0 +1,27 @@
+/* For information on how to create your own theme, please see:
+http://ionicframework.com/docs/theming/ */
+
+@font-face {
+    font-family: "suse";
+    src: url("../assets/fonts/suse.ttf");
+}
+
+:root {
+    /* Set the font family of the entire app */
+    --ion-font-family: 'suse';
+}
+
+ion-segment {
+    --background: transparent;
+}
+
+ion-segment-button {
+    --border-radius: 20px;
+}
+
+@media (prefers-color-scheme: light) {
+    ion-segment-button {
+        --indicator-color: #FFEFDE;
+        --color-checked: #AD5B00;
+    }
+}
